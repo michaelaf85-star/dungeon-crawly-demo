@@ -25,9 +25,15 @@ Make your hero, then step through the portals in your Player Lair.
 - **Minor Healing Potions** (key 3) that recharge like the Mana Potion.
 - **Auto save**: your hero, gear, bag, chest and progress save automatically. Continue on the start menu picks up where you left off.
 - **Touch Grass wilds**: an open map with forest, meadows, a lake and hills. Chop trees and mine rocks with your weapon, pick crops, hunt deer, rabbits and boars, and fish at the lake (a timing minigame). Timed treasure chests, random mini dungeon portals, and demon rifts that send Imps, Hellhounds and Demon Brutes after you until you destroy them.
-- **Cooking and food buffs**: cook at a campfire, then eat (key 4) for a 4-minute buff: move speed, max health, mana regen or damage.
+- **Cooking and food buffs**: cook at a campfire, then eat (hotbar key 4) for a 4-minute buff: move speed, max health, mana regen or damage.
 - **The Den**: craft furniture at the workbench (bed, table, chairs, bookshelf, rug, brazier, plants, trophy stand, storage chests, cooking fire) and place it where you like.
 - **Music, sound effects and particles**, a pause menu with volume settings, and doors on every side of the dungeon rooms.
+- **Levels 1-100** and **four stats**: STR (melee damage, knockback), DEX (gun and crossbow damage, crits, attack speed, faster dodge), STA (health and regen) and INT (spell damage, mana and regen). Press **C** to spend points.
+- **Gear that scales with you**: drops roll STR / DEX / STA / INT and level requirements, and get stronger as you level.
+- **13 abilities** learned from gear: Meteor Storm, Elemental Rain, Nova, Chain Lightning, Frost Nova, Titan Cleave, Whirlwind, Ground Stomp, Shoulder Charge, Arrow Rain, Volley, Piercing Shot and Explosive Round. Each levels up to 5 and comes in fire, ice, lightning or physical versions.
+- **Element combos**: fire on frozen foes makes steam, fire near lava erupts, ice turns lava into a rock bridge, lightning electrifies puddles, frozen foes shatter.
+- **Spell Book (K)** with no limit, and a **hotbar on keys 1-0** for abilities, potions and food.
+- **A darker, richer look**: lit stone and brick, flowing lava with embers and bubbles, puddles that splash, glowing particles, fog and torchlight.
 
 ## Install
 
@@ -52,8 +58,9 @@ If the game says something is missing, install the Microsoft Visual C++ Redistri
 | Right mouse | Gun |
 | Space | Dodge roll |
 | R | Reload. Press R again in the gold zone for a perfect reload |
-| 1 / 2 / 3 | Focus Draught / Mana Potion / Minor Healing Potion |
-| 4 / 5 | Eat the picked food / pick the next food |
+| 1 - 0 | Hotbar: abilities, potions and food (1 Focus Draught, 2 Mana Potion, 3 Healing Potion, 4 food; Shift+4 picks the next food) |
+| K | Spell Book: set up the hotbar |
+| C | Character: spend stat points |
 | Tab or I | Inventory |
 | F / G | Loot: F puts it in your bag, G equips it now |
 | H | Hood on / off |
