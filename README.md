@@ -8,11 +8,12 @@ Make your hero, then step through the portals in your Player Lair.
 ## What's in the demo
 
 - **Start menu** and **character creator**: hair styles, facial hair, skin tones, and RGB sliders for skin, jacket, pants, boots and hair.
-- **The Player Lair**, a hub with 7 portals:
+- **The Player Lair**, a hub with 8 portals and stairs down to your Den:
   - Mini Dungeon Randomizer
   - Main Dungeons 1-4: Giant Skeleton, Giant Mech, Giant Mecha Baby, Giant Evil Necro
   - Boss Rush
   - Crawly Endurance (endless waves)
+  - Touch Grass (the open wilds)
 - **Enemies**: 9 types (Skeletons, Zombies, Undead Commandos, Rangers, Wizzys, Mechs, Skeleton Dragons and more), with mini bosses and giant bosses.
 - **Sword and gun combat**, dodge rolls and timed reloads that cost Mana.
 - **Item drops**: weapons and armor. Chest armor changes your whole outfit (mech plate, pilot suit, wizard robes), and wizard hats show on your head.
@@ -23,6 +24,10 @@ Make your hero, then step through the portals in your Player Lair.
 - **Cover walls, mazes and lava pools** in the rooms. Walls block shots both ways; roll over lava or lose 15 HP. Enemies can fall in too.
 - **Minor Healing Potions** (key 3) that recharge like the Mana Potion.
 - **Auto save**: your hero, gear, bag, chest and progress save automatically. Continue on the start menu picks up where you left off.
+- **Touch Grass wilds**: an open map with forest, meadows, a lake and hills. Chop trees and mine rocks with your weapon, pick crops, hunt deer, rabbits and boars, and fish at the lake (a timing minigame). Timed treasure chests, random mini dungeon portals, and demon rifts that send Imps, Hellhounds and Demon Brutes after you until you destroy them.
+- **Cooking and food buffs**: cook at a campfire, then eat (key 4) for a 4-minute buff: move speed, max health, mana regen or damage.
+- **The Den**: craft furniture at the workbench (bed, table, chairs, bookshelf, rug, brazier, plants, trophy stand, storage chests, cooking fire) and place it where you like.
+- **Music, sound effects and particles**, a pause menu with volume settings, and doors on every side of the dungeon rooms.
 
 ## Install
 
@@ -48,12 +53,14 @@ If the game says something is missing, install the Microsoft Visual C++ Redistri
 | Space | Dodge roll |
 | R | Reload. Press R again in the gold zone for a perfect reload |
 | 1 / 2 / 3 | Focus Draught / Mana Potion / Minor Healing Potion |
+| 4 / 5 | Eat the picked food / pick the next food |
 | Tab or I | Inventory |
 | F / G | Loot: F puts it in your bag, G equips it now |
 | H | Hood on / off |
 | T | Aim assist on / off |
-| E | Enter a portal or door, take the exit, open a chest, use the workbench |
-| Esc | In a dungeon: back to the Lair. In the Lair: menu |
+| E | Use: portals, doors, chests, the workbench, stairs; pick crops, fish, cook |
+| B | In the Den: place furniture (Q / E pick, R turn, left click place, right click pick up) |
+| Esc | Pause menu: Return to Crawl, Return to Lair, Main Menu, Exit Game; music, sound and particle settings |
 
 Your hero saves automatically (to %LOCALAPPDATA%\DungeonCrawly\Saved), including your gear, bag and chest. Dying keeps your gear.
 
