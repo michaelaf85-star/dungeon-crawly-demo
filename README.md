@@ -5,6 +5,8 @@ An unknown force is raising the dead for its own army. Somebody has to crawl dow
 This is an early demo of **Dungeon Crawly**, a 16-bit style dungeon crawler for Windows.
 Make your hero, then step through the portals in your Player Lair.
 
+**Join the community on Discord:** https://discord.gg/Tussg2xJKT
+
 ## What's in the demo
 
 - **Start menu** and the **Crawly Creator** (make your hero): hair styles, facial hair, skin tones, and RGB sliders for skin, jacket, pants, boots and hair.
@@ -35,8 +37,15 @@ Make your hero, then step through the portals in your Player Lair.
 - **Spell Book (K)** with no limit, and a **hotbar on keys 1-0** for abilities, potions and food.
 - **A darker, richer look**: lit stone and brick, flowing lava with embers and bubbles, puddles that splash, glowing particles, fog and torchlight.
 - **Online co-op for up to 4 players** (new in v0.4.0): on the start menu pick **Host Co-op** to get an invite code, and your friends pick **Join Co-op** and type it in. It works over the internet through Epic Online Services, with no ports to open and no account needed. You play the host's world together, each with your own hero.
+- **New in v0.4.2**: **a game key is now needed to play** (see Game key below), and the Mini Dungeon Randomizer portal now stands in one even row with Touch Grass and the main dungeons, with each name and level right under its portal.
 - **New in v0.4.1**: **mouse pointer options** (Esc > Mouse pointer...: nine pixel-art styles, colours, size, opacity, outline and a combat crosshair), **a new title menu** on a live scene of Bonefrost Keep at dusk, and **co-op monsters that match the strongest hero** in the party.
 - **New in v0.4.0**: five new regions with a castle for each main dungeon, monster levels, the Frost Bone King, six new weapon types (Greatsword, Machine Pistol, Shotgun, Rocket Launcher, Arcane Staff, Wand), 7 new hairstyles, deep flowing lava, damp stone and glassy ice that catch the light, a torch that follows your hero, real-time water reflections and rivers, **Click to Move** and **controller support**.
+
+## Game key
+
+From v0.4.2 on, the demo needs a **game key** (it looks like `DCRW-XXXXX-XXXXX-XXXXX`). The first time you start the game it asks for it: type it, paste it with Ctrl+V, or pick the letters with a controller. The key is checked online once, then about once a week, and you can play offline for up to 14 days in between. Each key works on 2 PCs.
+
+**Need a key? Ask in our Discord: https://discord.gg/Tussg2xJKT**
 
 ## Install
 
