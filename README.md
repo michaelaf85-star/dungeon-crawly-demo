@@ -7,10 +7,10 @@ Make your hero, then step through the portals in your Player Lair.
 
 ## What's in the demo
 
-- **Start menu** and **character creator**: hair styles, facial hair, skin tones, and RGB sliders for skin, jacket, pants, boots and hair.
+- **Start menu** and the **Crawly Creator** (make your hero): hair styles, facial hair, skin tones, and RGB sliders for skin, jacket, pants, boots and hair.
 - **The Player Lair**, a hub with 8 portals and stairs down to your Den:
   - Mini Dungeon Randomizer
-  - Main Dungeons 1-4: Giant Skeleton, Giant Mech, Giant Mecha Baby, Giant Evil Necro
+  - Main Dungeons 1-4: the Frost Bone King, Giant Mech, Giant Mecha Baby, Giant Evil Necro
   - Boss Rush
   - Crawly Endurance (endless waves)
   - Touch Grass (the open wilds)
@@ -34,6 +34,9 @@ Make your hero, then step through the portals in your Player Lair.
 - **Element combos**: fire on frozen foes makes steam, fire near lava erupts, ice turns lava into a rock bridge, lightning electrifies puddles, frozen foes shatter.
 - **Spell Book (K)** with no limit, and a **hotbar on keys 1-0** for abilities, potions and food.
 - **A darker, richer look**: lit stone and brick, flowing lava with embers and bubbles, puddles that splash, glowing particles, fog and torchlight.
+- **Online co-op for up to 4 players** (new in v0.4.0): on the start menu pick **Host Co-op** to get an invite code, and your friends pick **Join Co-op** and type it in. It works over the internet through Epic Online Services, with no ports to open and no account needed. You play the host's world together, each with your own hero.
+- **New in v0.4.1**: **mouse pointer options** (Esc > Mouse pointer...: nine pixel-art styles, colours, size, opacity, outline and a combat crosshair), **a new title menu** on a live scene of Bonefrost Keep at dusk, and **co-op monsters that match the strongest hero** in the party.
+- **New in v0.4.0**: five new regions with a castle for each main dungeon, monster levels, the Frost Bone King, six new weapon types (Greatsword, Machine Pistol, Shotgun, Rocket Launcher, Arcane Staff, Wand), 7 new hairstyles, deep flowing lava, damp stone and glassy ice that catch the light, a torch that follows your hero, real-time water reflections and rivers, **Click to Move** and **controller support**.
 
 ## Install
 
@@ -59,15 +62,24 @@ If the game says something is missing, install the Microsoft Visual C++ Redistri
 | Space | Dodge roll |
 | R | Reload. Press R again in the gold zone for a perfect reload |
 | 1 - 0 | Hotbar: abilities, potions and food (1 Focus Draught, 2 Mana Potion, 3 Healing Potion, 4 food; Shift+4 picks the next food) |
-| K | Spell Book: set up the hotbar |
+| Ctrl+1 - Ctrl+4, Alt+1 - Alt+4 | The two small hotbars beside the main one |
+| K | Spell Book: set up the hotbars |
 | C | Character: spend stat points |
 | Tab or I | Inventory |
+| M | World map: the regions and castles you have found; click one to travel there |
+| L | Recall to Lair: a 3-second channel (taking damage breaks it), then a portal in the Lair takes you back. 1 minute cooldown |
 | F / G | Loot: F puts it in your bag, G equips it now |
 | H | Hood on / off |
 | T | Aim assist on / off |
 | E | Use: portals, doors, chests, the workbench, stairs; pick crops, fish, cook |
 | B | In the Den: place furniture (Q / E pick, R turn, left click place, right click pick up) |
-| Esc | Pause menu: Return to Crawl, Return to Lair, Main Menu, Exit Game; music, sound and particle settings |
+| Esc | Pause menu: Return to Crawl, Return to Lair, Main Menu, Exit Game; music, sound, graphics, mouse pointer and controls |
+
+Every key can be changed in Esc > **Controls...**: each action has a primary and a secondary key.
+
+**Click to Move** (Esc > Controls... > Control method): left-click the ground to walk, a monster to attack it, loot to pick it up; hold Shift to stand still and attack with both buttons; right mouse is your left hand; Space dodges toward the cursor.
+
+**Controller** (Xbox or PlayStation): left stick move, right stick aim (aim assist when you let go), RT / LT attack, A dodge, B use / loot, X / Y healing / mana potion, LB or RB + face buttons / D-pad for the hotbars, Menu pause, View map. Change any button on the Controller tab.
 
 Your hero saves automatically (to %LOCALAPPDATA%\DungeonCrawly\Saved), including your gear, bag and chest. Dying keeps your gear.
 
@@ -76,4 +88,5 @@ Your hero saves automatically (to %LOCALAPPDATA%\DungeonCrawly\Saved), including
 ## Notes
 
 - This is a Development build of an early demo, so expect rough edges.
+- Online co-op needs an internet connection. Windows may ask once whether to let the game through the firewall; allow it so friends can join you.
 - Feedback is welcome!
